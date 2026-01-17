@@ -65,7 +65,7 @@ Throughout this course, I implemented several key algorithms both using framewor
 
 ## 🔗 Quick Links
 
-- 📜 [My Certificate](#) *(Add link when completed)*
+- 📜 [My Certificate](#) 
 - 🎓 [Coursera Specialization](https://www.coursera.org/specializations/machine-learning-introduction)
 - 📚 [DeepLearning.AI Resources](https://www.deeplearning.ai/)
 - 📝 [Course Notes](./notes/)
